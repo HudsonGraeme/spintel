@@ -1,500 +1,500 @@
 {
   "89x-windsor": {
-    "last_poll_at": 1798705759,
-    "last_ok_at": 1798705759,
-    "last_spin_at": 1798705522,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735290,
     "consec_fails": 0
   },
   "bear-edmonton": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705546,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735136,
     "consec_fails": 0
   },
   "beat-915-kitchener": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798705560,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798735020,
     "consec_fails": 0
   },
   "big-101-barrie": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798705440,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735200,
     "consec_fails": 0
   },
   "big-963-kingston": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798705500,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798735140,
     "consec_fails": 0
   },
   "bnc-bdn-brandon": {
-    "last_poll_at": 1798705762,
-    "last_ok_at": 1798705762,
-    "last_spin_at": 1798705613,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735193,
     "consec_fails": 0
   },
   "bnc-frd-fredericton": {
-    "last_poll_at": 1798705758,
-    "last_ok_at": 1798705758,
-    "last_spin_at": 1798705564,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735014,
     "consec_fails": 0
   },
   "bnc-kw-kitchener": {
-    "last_poll_at": 1798705759,
-    "last_ok_at": 1798705759,
-    "last_spin_at": 1798705852,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735531,
     "consec_fails": 0
   },
   "bnc-mid-midland": {
-    "last_poll_at": 1798705761,
-    "last_ok_at": 1798705761,
-    "last_spin_at": 1798705631,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735102,
     "consec_fails": 0
   },
   "bnc-wpg-winnipeg": {
-    "last_poll_at": 1798705758,
-    "last_ok_at": 1798705758,
-    "last_spin_at": 1798704956,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798734184,
     "consec_fails": 0
   },
   "boom-1019-cornwall": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798667340,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798753740,
     "consec_fails": 0
   },
   "boom-997-ottawa": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798674840,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798761240,
     "consec_fails": 0
   },
   "bx93-london": {
-    "last_poll_at": 1798705759,
-    "last_ok_at": 1798705759,
-    "last_spin_at": 1798705629,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735280,
     "consec_fails": 0
   },
   "cfox-vancouver": {
-    "last_poll_at": 1798705765,
-    "last_ok_at": 1798705765,
-    "last_spin_at": 1798705140,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798734720,
     "consec_fails": 0
   },
   "chom-977-montreal": {
-    "last_poll_at": 1798705452,
-    "last_ok_at": 1798705452,
-    "last_spin_at": 1798705410,
+    "last_poll_at": 1798735031,
+    "last_ok_at": 1798735031,
+    "last_spin_at": 1798734874,
     "consec_fails": 0
   },
   "chuck-925-edmonton": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798705440,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798734600,
     "consec_fails": 0
   },
   "chum-1045": {
-    "last_poll_at": 1798705451,
-    "last_ok_at": 1798705451,
-    "last_spin_at": 1798705436,
+    "last_poll_at": 1798735031,
+    "last_ok_at": 1798735031,
+    "last_spin_at": 1798734971,
     "consec_fails": 0
   },
   "cime-saint-j-r-me": {
-    "last_poll_at": 1798705762,
-    "last_ok_at": 1798705762,
-    "last_spin_at": 1798705685,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735321,
     "consec_fails": 0
   },
   "cisn-country-edmonton": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798705500,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798735200,
     "consec_fails": 0
   },
   "cjay-92-calgary": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705657,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735160,
     "consec_fails": 0
   },
   "ckoi-montreal": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798705619,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735147,
     "consec_fails": 0
   },
   "country-104-woodstock": {
-    "last_poll_at": 1798705765,
-    "last_ok_at": 1798705765,
-    "last_spin_at": 1798705560,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798735200,
     "consec_fails": 0
   },
   "country-105-calgary": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798705440,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798734900,
     "consec_fails": 0
   },
   "dave-1075-kitchener": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798674840,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798761240,
     "consec_fails": 0
   },
   "edge-1021-toronto": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798705440,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735140,
     "consec_fails": 0
   },
   "edge-1073-calgary": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798674720,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798761120,
     "consec_fails": 0
   },
   "energie-943-montreal": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705561,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735262,
     "consec_fails": 0
   },
   "energie-989-quebec": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705573,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798733996,
     "consec_fails": 0
   },
   "energy-953-hamilton": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798705380,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798735080,
     "consec_fails": 0
   },
   "fm96-london": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798705380,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798734720,
     "consec_fails": 0
   },
   "fresh-1005-peterborough": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
     "last_spin_at": 1798745760,
     "consec_fails": 0
   },
   "fresh-1031-stthomas": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798705380,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798735080,
     "consec_fails": 0
   },
   "fresh-1043-kingston": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798705500,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798735020,
     "consec_fails": 0
   },
   "fresh-1045-cornwall": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798674840,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798761240,
     "consec_fails": 0
   },
   "fresh-931-barrie": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798705440,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798734960,
     "consec_fails": 0
   },
   "htz-st-catharines": {
-    "last_poll_at": 1798705762,
-    "last_ok_at": 1798705762,
-    "last_spin_at": 1798705726,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735294,
     "consec_fails": 0
   },
   "jump-1069-ottawa": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798674840,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798761240,
     "consec_fails": 0
   },
   "kyk-alma": {
-    "last_poll_at": 1798705762,
-    "last_ok_at": 1798705762,
-    "last_spin_at": 1798705743,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798714541,
     "consec_fails": 0
   },
   "magic-1061-guelph": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
-    "last_spin_at": 1798674720,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798761120,
     "consec_fails": 0
   },
   "mov-frd-fredericton": {
-    "last_poll_at": 1798705758,
-    "last_ok_at": 1798705758,
-    "last_spin_at": 1798705454,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798734945,
     "consec_fails": 0
   },
   "mov-hfx-halifax": {
-    "last_poll_at": 1798705759,
-    "last_ok_at": 1798705759,
-    "last_spin_at": 1798705474,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735038,
     "consec_fails": 0
   },
   "mov-ott-ottawa": {
-    "last_poll_at": 1798705759,
-    "last_ok_at": 1798705759,
-    "last_spin_at": 1798705637,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735091,
     "consec_fails": 0
   },
   "mov-van-vancouver": {
-    "last_poll_at": 1798705758,
-    "last_ok_at": 1798705758,
-    "last_spin_at": 1798705720,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735177,
     "consec_fails": 0
   },
   "nrj-gat-gatineau": {
-    "last_poll_at": 1798705761,
-    "last_ok_at": 1798705761,
-    "last_spin_at": 1798706116,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798734485,
     "consec_fails": 0
   },
   "nrj-mag-magog": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798705542,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798733845,
     "consec_fails": 0
   },
   "nrj-rn-rouyn-noranda": {
-    "last_poll_at": 1798705761,
-    "last_ok_at": 1798705761,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
     "last_spin_at": 1796047951,
     "consec_fails": 0
   },
   "nrj-sag-saguenay": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798705670,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798734007,
     "consec_fails": 0
   },
   "nrj-tr-trois-rivi-res": {
-    "last_poll_at": 1798705761,
-    "last_ok_at": 1798705761,
-    "last_spin_at": 1798706943,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735258,
     "consec_fails": 0
   },
   "nrj-vd-val-d-or": {
-    "last_poll_at": 1798705761,
-    "last_ok_at": 1798705761,
-    "last_spin_at": 1798707888,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798736260,
     "consec_fails": 0
   },
   "pc-bdn-brandon": {
-    "last_poll_at": 1798705759,
-    "last_ok_at": 1798705759,
-    "last_spin_at": 1798705648,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735239,
     "consec_fails": 0
   },
   "pc-orl-orillia": {
-    "last_poll_at": 1798705759,
-    "last_ok_at": 1798705759,
-    "last_spin_at": 1798705655,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735255,
     "consec_fails": 0
   },
   "pc-pem-pembroke": {
-    "last_poll_at": 1798705758,
-    "last_ok_at": 1798705758,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
     "last_spin_at": 1794488836,
     "consec_fails": 0
   },
   "pc-reg-regina": {
-    "last_poll_at": 1798705758,
-    "last_ok_at": 1798705758,
-    "last_spin_at": 1798705659,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735129,
     "consec_fails": 0
   },
   "pc-sud-sudbury": {
-    "last_poll_at": 1798705761,
-    "last_ok_at": 1798705761,
-    "last_spin_at": 1798705702,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735286,
     "consec_fails": 0
   },
   "peak-951-collingwood": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798705560,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735020,
     "consec_fails": 0
   },
   "pla-rbv-roberval": {
-    "last_poll_at": 1798705762,
-    "last_ok_at": 1798705762,
-    "last_spin_at": 1798705602,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735212,
     "consec_fails": 0
   },
   "power-97-winnipeg": {
-    "last_poll_at": 1798705765,
-    "last_ok_at": 1798705765,
-    "last_spin_at": 1798705080,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798734720,
     "consec_fails": 0
   },
   "pure-country-94-ottawa": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705583,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735134,
     "consec_fails": 0
   },
   "q107-toronto": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798705380,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735080,
     "consec_fails": 0
   },
   "rge-gat-gatineau": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798706247,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735719,
     "consec_fails": 0
   },
   "rge-qc-quebec-city": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798705726,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735188,
     "consec_fails": 0
   },
   "rge-sag-saguenay": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798705679,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735323,
     "consec_fails": 0
   },
   "rge-tr-trois-rivi-res": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798706936,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798736576,
     "consec_fails": 0
   },
   "rock-101-vancouver": {
-    "last_poll_at": 1798705765,
-    "last_ok_at": 1798705765,
-    "last_spin_at": 1798704840,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
+    "last_spin_at": 1798735140,
     "consec_fails": 0
   },
   "rouge-1073-montreal": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705494,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735208,
     "consec_fails": 0
   },
   "ryt-lvl-laval": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798705521,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735140,
     "consec_fails": 0
   },
   "ryt-sag-saguenay": {
-    "last_poll_at": 1798705762,
-    "last_ok_at": 1798705762,
-    "last_spin_at": 1798705522,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735115,
     "consec_fails": 0
   },
   "ryt-shr-sherbrooke": {
-    "last_poll_at": 1798705762,
-    "last_ok_at": 1798705762,
-    "last_spin_at": 1798705521,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735200,
     "consec_fails": 0
   },
   "rythme-1029-quebec": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705522,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735156,
     "consec_fails": 0
   },
   "the-beat-945-vancouver": {
-    "last_poll_at": 1798705452,
-    "last_ok_at": 1798705452,
-    "last_spin_at": 1798705314,
+    "last_poll_at": 1798735031,
+    "last_ok_at": 1798735031,
+    "last_spin_at": 1798734897,
     "consec_fails": 0
   },
   "virgin-1053-kitchener": {
-    "last_poll_at": 1798705756,
-    "last_ok_at": 1798705756,
-    "last_spin_at": 1798705946,
+    "last_poll_at": 1798735334,
+    "last_ok_at": 1798735334,
+    "last_spin_at": 1798735404,
     "consec_fails": 0
   },
   "virgin-1073-victoria": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705655,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735203,
     "consec_fails": 0
   },
   "virgin-959-montreal": {
-    "last_poll_at": 1798705452,
-    "last_ok_at": 1798705452,
-    "last_spin_at": 1798705418,
+    "last_poll_at": 1798735031,
+    "last_ok_at": 1798735031,
+    "last_spin_at": 1798734891,
     "consec_fails": 0
   },
   "virgin-975-london": {
-    "last_poll_at": 1798705756,
-    "last_ok_at": 1798705756,
-    "last_spin_at": 1798705594,
+    "last_poll_at": 1798735334,
+    "last_ok_at": 1798735334,
+    "last_spin_at": 1798735200,
     "consec_fails": 0
   },
   "virgin-999-toronto": {
-    "last_poll_at": 1798705452,
-    "last_ok_at": 1798705452,
-    "last_spin_at": 1798705280,
+    "last_poll_at": 1798735031,
+    "last_ok_at": 1798735031,
+    "last_spin_at": 1798734905,
     "consec_fails": 0
   },
   "vr-cgy-calgary": {
-    "last_poll_at": 1798705758,
-    "last_ok_at": 1798705758,
-    "last_spin_at": 1798705679,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735205,
     "consec_fails": 0
   },
   "vr-edm-edmonton": {
-    "last_poll_at": 1798705757,
-    "last_ok_at": 1798705757,
-    "last_spin_at": 1798705675,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735220,
     "consec_fails": 0
   },
   "vr-hfx-halifax": {
-    "last_poll_at": 1798705759,
-    "last_ok_at": 1798705759,
-    "last_spin_at": 1798705572,
+    "last_poll_at": 1798735335,
+    "last_ok_at": 1798735335,
+    "last_spin_at": 1798735128,
     "consec_fails": 0
   },
   "vr-wnd-windsor": {
-    "last_poll_at": 1798705761,
-    "last_ok_at": 1798705761,
-    "last_spin_at": 1798705579,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798735145,
     "consec_fails": 0
   },
   "vr-wpg-winnipeg": {
-    "last_poll_at": 1798705760,
-    "last_ok_at": 1798705760,
-    "last_spin_at": 1798705004,
+    "last_poll_at": 1798735336,
+    "last_ok_at": 1798735336,
+    "last_spin_at": 1798734509,
     "consec_fails": 0
   },
   "wolf-1015-peterborough": {
-    "last_poll_at": 1798705764,
-    "last_ok_at": 1798705764,
+    "last_poll_at": 1798735338,
+    "last_ok_at": 1798735338,
     "last_spin_at": 1798745760,
     "consec_fails": 0
   },
   "y108-hamilton": {
-    "last_poll_at": 1798705763,
-    "last_ok_at": 1798705763,
-    "last_spin_at": 1798705500,
+    "last_poll_at": 1798735337,
+    "last_ok_at": 1798735337,
+    "last_spin_at": 1798735140,
     "consec_fails": 0
   },
   "z1035-toronto": {
-    "last_poll_at": 1798705756,
-    "last_ok_at": 1798705756,
-    "last_spin_at": 1798705715,
+    "last_poll_at": 1798735334,
+    "last_ok_at": 1798735334,
+    "last_spin_at": 1798735213,
     "consec_fails": 0
   }
 }
